@@ -154,8 +154,8 @@ The matching table with subject-wise grades, plus buttons to download the chart 
 
 ### 1. Clone the repository
 ```bash
-git clone https://github.com/<your-username>/<repo-name>.git
-cd <repo-name>
+git clone https://github.com/PremSainathReddy/student-performance-analytics-dashboard.git
+cd student-performance-analytics-dashboard
 ```
 
 ### 2. Create a virtual environment (recommended)
@@ -230,7 +230,7 @@ This project is for educational and academic-analytics purposes. Use the scraper
 **Mallavalla Prem Sainath Reddy**
 B.Tech CSE, G. Pullaiah College of Engineering and Technology
 
-- GitHub: [@your-username](https://github.com/your-username)
-- LinkedIn: [your-linkedin](https://linkedin.com/in/your-linkedin)
+- GitHub: [@PremSainathReddy](https://github.com/PremSainathReddy)
+- LinkedIn: [thisdataguy](https://linkedin.com/in/thisdataguy)
 
 ⭐ If you found this project useful, consider giving it a star!
