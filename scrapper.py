@@ -37,8 +37,8 @@ async def scrape_batch(prefix, numbers):
     async with async_playwright() as p:
         browser = await p.chromium.launch(headless=True)
         page = await browser.new_page()
-
-        await page.goto("https://results.gpcet.ac.in/exam/4392", timeout=60000)
+        link = "link_to_your_page"  # Replace with the actual link if needed
+        await page.goto(link, timeout=60000)
 
         for num in numbers:
             roll = f"{prefix}{num}"
